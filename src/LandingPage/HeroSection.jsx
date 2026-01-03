@@ -134,7 +134,7 @@ const HeroSection = () => {
             >
               {[
                 { number: "10+", label: "Years Experience" },
-                { number: "150+", label: "Projects Completed" },
+                { number: "450+", label: "Projects Completed" },
                 { number: "100%", label: "Client Satisfaction" },
               ].map((item, index) => (
                 <motion.div

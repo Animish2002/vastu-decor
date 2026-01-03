@@ -31,7 +31,7 @@ const AboutUs = () => {
       icon: <Clock className="h-5 w-5" />,
     },
     {
-      value: "150",
+      value: "450",
       label: "Projects Completed",
       icon: <Briefcase className="h-5 w-5" />,
     },
