@@ -1,7 +1,9 @@
 import React from "react";
+import { useNavigate } from "react-router-dom";
 import { Card, CardContent } from "../components/ui/card";
 
 const Services = () => {
+  const navigate = useNavigate();
   const services = [
     {
       title: "Interior Painting",
@@ -120,10 +122,16 @@ const Services = () => {
                 a personalized quote tailored to your project needs.
               </p>
               <div className="flex flex-wrap gap-4">
-                <button className="bg-white text-indigo-900 px-8 py-3 rounded-md hover:bg-indigo-50 transition-colors font-medium shadow-lg">
+                <a
+                  href="/#contact"
+                  className="bg-white text-indigo-900 px-8 py-3 rounded-md hover:bg-indigo-50 transition-colors font-medium shadow-lg inline-block"
+                >
                   Get a Free Quote
-                </button>
-                <button className="border border-white text-white px-8 py-3 rounded-md hover:bg-slate-800 transition-colors font-medium">
+                </a>
+                <button
+                  onClick={() => navigate("/gallery")}
+                  className="border border-white text-white px-8 py-3 rounded-md hover:bg-slate-800 transition-colors font-medium"
+                >
                   View Our Portfolio
                 </button>
               </div>

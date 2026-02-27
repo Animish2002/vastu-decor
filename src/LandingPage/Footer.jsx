@@ -143,17 +143,17 @@ const Footer = () => {
 
         <div className="flex flex-col md:flex-row justify-between items-center">
           <p className="text-slate-500 mb-4 md:mb-0 text-sm">
-            © 2025 Vastu Decor & Home Solutions. All rights reserved.
+            © {new Date().getFullYear()} Vastu Decor & Home Solutions. All rights reserved.
           </p>
           <span className="text-slate-500 text-sm">
             Designed with <span className="text-red-500">♥</span> by
             <a
-              href="https://www.animishchopade.in/"
+              href="https://thefortune.club/"
               target="_blank"
               rel="noopener noreferrer"
               className="text-yellow-500 hover:underline ml-1"
             >
-              Animish Chopade
+              The Fortune Club
             </a>
           </span>
         </div>

@@ -2,13 +2,18 @@ import { useEffect } from "react";
 import { useLocation } from "react-router-dom";
 
 const ScrollToTop = () => {
-  const { pathname } = useLocation();
+  const { pathname, hash } = useLocation();
 
   useEffect(() => {
-    // Always scroll to top when pathname changes
-    // window.scrollTo({ top: 0, left: 0, behavior: "smooth" }); // or "smooth"
-    window.scrollTo({ top: 0 });
-  }, [pathname]);
+    if (hash) {
+      const element = document.getElementById(hash.replace("#", ""));
+      if (element) {
+        element.scrollIntoView({ behavior: "smooth", block: "start" });
+      }
+    } else {
+      window.scrollTo({ top: 0 });
+    }
+  }, [pathname, hash]);
 
   return null;
 };
