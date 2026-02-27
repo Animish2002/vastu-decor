@@ -1,4 +1,3 @@
-import React from "react";
 import { SITE_URL } from "../config";
 
 const ORGANIZATION_SCHEMA = {
